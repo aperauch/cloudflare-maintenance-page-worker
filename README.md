@@ -14,7 +14,7 @@ A simple Cloudflare Worker that displays a professional, accessible maintenance 
 
 ## Deploy
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/aperauch/maintenance-page-worker)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/aperauch/cloudflare-maintenance-page-worker)
 
 > Clicking the button above will clone this repository to your GitHub account and deploy it to your Cloudflare account.
 
