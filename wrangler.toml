@@ -1,0 +1,15 @@
+name = "maintenance-page"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# Uncomment and configure the following to route to a custom domain:
+# 
+# Option 1: Route pattern (requires zone_id)
+# [[routes]]
+# pattern = "example.gov/*"
+# zone_id = "your-zone-id-here"
+#
+# Option 2: Custom domain (automatically provisions SSL)
+# [[routes]]
+# pattern = "maintenance.example.gov"
+# custom_domain = true
